@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-04-08T00:12:46.801330",
+  "count": 2,
+  "announcements": [
+    {
+      "title": "南山区2026年保障性租赁住房项目认定信息的公示（第二批）",
+      "url": "https://www.szns.gov.cn/nsqzjj/gkmlpt/content/12/12705/post_12705859.html",
+      "date": null,
+      "source": "南山区住房和建设局",
+      "housing_type": "租赁"
+    },
+    {
+      "title": "入住龙岗区政府组织配租的保障性租赁住房需满足哪些条件？",
+      "url": "https://www.lg.gov.cn/bmzz/zjj/xxgk/qt/cjwt/content/post_12676414.html",
+      "date": "2026-03-10",
+      "source": "龙岗区住房和建设局",
+      "housing_type": "租赁"
+    }
+  ]
+}
